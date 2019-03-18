@@ -2,6 +2,8 @@ Welcome to the ICP-8 wiki!
 
 [Video](https://www.youtube.com/watch?v=EMWasnCSVyI)
 
+[Tweet image](https://drive.google.com/file/d/1rwafRTnTwu1CsSrpcVGIpSHQwaSju8Z7/view)
+
 # **Introduction**
 ***
 For this ICP we will learn to integrate Raspberry pi with arduino.
